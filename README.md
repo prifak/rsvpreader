@@ -18,6 +18,15 @@ Lightweight, zero-dependency RSVP (Rapid Serial Visual Presentation) e-book read
 
 To sign release builds locally, create a gitignored `keystore.properties` in the project root with `storeFile`, `storePassword`, `keyAlias`, and `keyPassword`.
 
+<p align="center">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" width="22%" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" width="22%" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" width="22%" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.png" width="22%" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/5.png" width="22%" />
+</p>
+
+
 ## License
 
 Licensed under the GNU General Public License v3.0 or later (GPL-3.0-or-later). See [LICENSE](LICENSE).
