@@ -394,7 +394,7 @@ class MainActivity : Activity() {
         }
     }
 
-    // ==================== Настройки и оформление ====================
+    // ==================== Settings & Appearance ====================
 
     private fun updateSettings(next: ReaderSettings) {
         settings = next
@@ -624,7 +624,7 @@ class MainActivity : Activity() {
         }
     }
 
-    // ==================== Библиотека и загрузка ====================
+    // ==================== Library & Loading ====================
 
     private fun restoreLastBookOrSample() {
         val lastId = prefs.lastBookId
@@ -956,7 +956,7 @@ class MainActivity : Activity() {
         }
     }
 
-    // ==================== Воспроизведение и режим текста ====================
+    // ==================== Playback & Text Mode ====================
 
     private fun togglePlaybackFromUi() {
         if (isLoading) return

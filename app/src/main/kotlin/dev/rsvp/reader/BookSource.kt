@@ -112,7 +112,7 @@ object BookIndexFile {
     const val RECORD_SIZE = 16
 
     /**
-     * За один проход записывает чистые абзацы в .txt и бинарную таблицу смещений в .idx.
+     * Writes normalized paragraphs to .txt and a binary offset table to .idx in a single pass.
      */
     fun write(
         txtFile: File,
@@ -168,7 +168,7 @@ object BookIndexFile {
     }
 
     /**
-     * Одноразово строит .idx поверх уже существующего .txt (для книг, импортированных раньше).
+     * Builds .idx once from an existing .txt file (for books imported before indexing).
      */
     fun rebuildFromTxt(
         txtFile: File,
@@ -263,7 +263,7 @@ object BookIndexFile {
         if (!src.renameTo(dst)) {
             dst.delete()
             if (!src.renameTo(dst)) {
-                throw IOException("Не удалось заменить файл ${dst.name}")
+                throw IOException("Failed to replace file ${dst.name}")
             }
         }
     }
@@ -386,7 +386,7 @@ class IndexedFileParagraphSource private constructor(
                     return null
                 }
 
-                // Проверяем, что последний абзац не выходит за границы .txt
+                // Verify that the last paragraph does not exceed .txt bounds
                 if (paragraphCount > 0) {
                     val lastRecordPos =
                         BookIndexFile.HEADER_SIZE +

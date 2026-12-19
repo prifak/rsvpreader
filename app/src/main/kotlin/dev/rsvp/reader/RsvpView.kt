@@ -144,7 +144,7 @@ class RsvpView(
         val pivotX = w * 0.36f
         val centerY = h * 0.46f
 
-        // Направляющие
+        // Alignment guides
         if (guideStyle != GuideStyle.NONE) {
             val topY = centerY - guideOffsetY
             val bottomY = centerY + guideOffsetY
@@ -156,7 +156,7 @@ class RsvpView(
             canvas.drawLine(pivotX, bottomY, pivotX, bottomY - tickLen, guidePaint)
         }
 
-        // Тонкая полоска прогресса в самом низу (видна и в режиме фокуса)
+        // Thin progress bar at the bottom (stays visible in focus mode)
         val total = engine.totalWords
         if (total > 0) {
             val fraction = ((engine.globalWordIndex + 1).toFloat() / total.toFloat()).coerceIn(0f, 1f)

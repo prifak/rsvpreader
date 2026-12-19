@@ -4,23 +4,23 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Горизонтальные направляющие -->
+    <!-- Horizontal guides -->
     <path
         android:strokeColor="#4A4A54"
         android:strokeWidth="2.5"
         android:strokeLineCap="round"
         android:pathData="M24,35 L84,35 M24,73 L84,73" />
-    <!-- Засечки ORP -->
+    <!-- ORP ticks -->
     <path
         android:strokeColor="#4A4A54"
         android:strokeWidth="2.5"
         android:strokeLineCap="round"
         android:pathData="M46,35 L46,42 M46,73 L46,66" />
-    <!-- Левая и правая часть «слова» -->
+    <!-- Left and right word segments -->
     <path
         android:fillColor="#ECECEC"
         android:pathData="M28,49 h11 v10 h-11 z M53,49 h27 v10 h-27 z" />
-    <!-- Опорная буква (ORP) -->
+    <!-- Focal letter (ORP) -->
     <path
         android:fillColor="#FF4D4D"
         android:pathData="M42.5,46 h7 v16 h-7 z" />
