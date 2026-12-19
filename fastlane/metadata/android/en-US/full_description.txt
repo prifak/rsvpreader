@@ -1,0 +1,12 @@
+A fast, lightweight, fully offline RSVP (Rapid Serial Visual Presentation) book reader with Optimal Recognition Point (ORP) highlighting.
+
+Features:
+- VSync-synchronized Canvas rendering engine up to 1200 WPM
+- Automatic pacing on punctuation, paragraphs, numbers, and abbreviations
+- Smart splitting of long words with hyphenation
+- Native parsers for FB2, FB2.ZIP, EPUB, and TXT (UTF-8, UTF-16, CP1251)
+- Instant book opening via binary paragraph index
+- Full-text scroll view synced to your current word
+- AMOLED, Dark, and Light themes with Material You accent support (Android 12+)
+- Volume keys for on-the-fly speed control
+- No ads, no tracking, no network permissions

@@ -1,0 +1,1 @@
+Initial release: VSync RSVP engine, FB2/EPUB/TXT parsers, instant indexed storage, full-text view, AMOLED/Dark/Light themes, and 10 languages.

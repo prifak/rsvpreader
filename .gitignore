@@ -1,0 +1,21 @@
+# Gradle & build outputs
+.gradle/
+build/
+app/build/
+captures/
+
+# Local paths & signing secrets
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+
+# JVM crash logs & IDE junk
+hs_err_pid*.log
+replay_pid*.log
+.idea/
+*.iml
+.DS_Store
+*~
+*.swp
